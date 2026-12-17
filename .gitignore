@@ -1,0 +1,8 @@
+.pio/
+.venv-cad/
+__pycache__/
+*.pyc
+.vscode/
+include/secrets.h
+*.stl
+.DS_Store
